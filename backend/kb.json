@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "disease": "Dengue",
+    "question": "What are the symptoms of dengue?",
+    "answer": "High fever, severe headache, pain behind the eyes, joint and muscle pain, rash. Seek medical care if you have bleeding or severe abdominal pain.",
+    "tags": "dengue symptoms",
+    "source": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+  },
+  {
+    "id": 2,
+    "disease": "Dengue",
+    "question": "How can I prevent dengue?",
+    "answer": "Avoid mosquito bites by using repellents, wearing long sleeves, and removing standing water around your home.",
+    "tags": "dengue prevention",
+    "source": "https://www.cdc.gov/dengue/prevention"
+  },
+  {
+    "id": 3,
+    "disease": "Malaria",
+    "question": "What are common symptoms of malaria?",
+    "answer": "Symptoms include fever, chills, sweats, headaches, nausea, and muscle pains. Severe cases can cause anemia or breathing difficulty.",
+    "tags": "malaria symptoms",
+    "source": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+  },
+  {
+    "id": 4,
+    "disease": "Malaria",
+    "question": "How to prevent malaria infection?",
+    "answer": "Use insecticide-treated bed nets, stay indoors at night, and take preventive medication when traveling to high-risk areas.",
+    "tags": "malaria prevention",
+    "source": "https://www.cdc.gov/malaria"
+  },
+  {
+    "id": 5,
+    "disease": "COVID-19",
+    "question": "What are the symptoms of COVID-19?",
+    "answer": "Most common symptoms are fever, cough, tiredness, and loss of taste or smell. Serious symptoms include difficulty breathing or chest pain.",
+    "tags": "covid19 symptoms",
+    "source": "https://www.who.int/health-topics/coronavirus"
+  },
+  {
+    "id": 6,
+    "disease": "COVID-19",
+    "question": "How can I protect myself from COVID-19?",
+    "answer": "Wear masks in crowded areas, wash hands often, and stay up to date with vaccinations.",
+    "tags": "covid19 prevention",
+    "source": "https://www.cdc.gov/coronavirus"
+  }
+]
